@@ -1,0 +1,96 @@
+body {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+.container h1 span {
+  color: rgb(49, 49, 255);
+}
+
+.container h1 .developer {
+  font-size: 0.7rem;
+  font-weight: 500;
+  margin-left: 8px;
+  color: black;
+}
+
+.control-add-task {
+  display: flex;
+  align-items: center;
+}
+
+.control-add-task input {
+  border: none;
+  outline: none;
+  border-radius: 5px 0 0 5px;
+  padding: 12px;
+  background-color: #f1f1f1;
+  font-size: 1.2em;
+  font-weight: 600;
+}
+
+.control-add-task button {
+  border: none;
+  border-radius: 0 5px 5px 0;
+  padding: 14px;
+  background-color: rgb(49, 49, 255);
+  color: #fff;
+  font-size: 0.9em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s ease-out;
+}
+
+.control-add-task button:hover {
+  background-color: rgb(29, 29, 202);
+}
+
+.container ul {
+  padding: 8px;
+}
+
+.container ul li {
+  list-style-type: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.container ul li:hover {
+  background-color: #f1f1f1;
+}
+
+.container ul li button {
+  border: none;
+  border-radius: 4px;
+  padding: 9px 14px;
+  background-color: rgb(234, 27, 27);
+  color: #fff;
+  font-size: 0.9em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s ease-out;
+}
+
+.container ul li button:hover {
+  background-color: darkred;
+}
+
+.finished {
+  text-decoration: line-through;
+}
